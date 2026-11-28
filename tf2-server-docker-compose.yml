@@ -14,7 +14,7 @@
 # and carries no version; the digest is the version, the daily freshness job
 # goes red when it moves, and the pin moves deliberately.
 x-images:
-  tf2-server: &tf2-server-image ${TF2_SERVER_IMAGE_TAG:-gameservermanagers/gameserver:${TF2_SERVER_IMAGE_VERSION:-tf2@sha256:2f5e8a92382132b88c3d664d8ce1641015045600442bb8f770efecee4b415d58}}
+  tf2-server: &tf2-server-image ${TF2_SERVER_IMAGE_TAG:-gameservermanagers/gameserver:${TF2_SERVER_IMAGE_VERSION:-tf2@sha256:d48eab018d0f47aa94be63fe57c09a7b3b0b2ffc8f325573c18243308697987d}}
 
 services:
   tf2-server:
