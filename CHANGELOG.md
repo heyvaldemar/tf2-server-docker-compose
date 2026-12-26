@@ -7,9 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Security
-
-- **`gameservermanagers/gameserver:tf2` was rebuilt upstream**; the pin moved from `sha256:7f2501004fed…` to `sha256:384408304527…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+_(no unreleased changes yet)_
 
 ## [2.2.8] - 2026-12-19
 
