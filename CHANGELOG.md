@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [2.2.9] - 2026-12-27
+
 ### Security
 
 - **`gameservermanagers/gameserver:tf2` was rebuilt upstream**; the pin moved from `sha256:7f2501004fed…` to `sha256:384408304527…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -199,7 +203,8 @@ s check is what notices a rebuild.
   suite. It deliberately does not boot the game: the image is 10 GB compressed,
   and a test that pretends a runner can hold it never runs.
 
-[Unreleased]: https://github.com/heyvaldemar/tf2-server-docker-compose/compare/v2.2.8...HEAD
+[Unreleased]: https://github.com/heyvaldemar/tf2-server-docker-compose/compare/v2.2.9...HEAD
+[2.2.9]: https://github.com/heyvaldemar/tf2-server-docker-compose/compare/v2.2.8...v2.2.9
 [2.2.8]: https://github.com/heyvaldemar/tf2-server-docker-compose/compare/v2.2.7...v2.2.8
 [2.2.7]: https://github.com/heyvaldemar/tf2-server-docker-compose/compare/v2.2.6...v2.2.7
 [2.2.6]: https://github.com/heyvaldemar/tf2-server-docker-compose/compare/v2.2.5...v2.2.6
